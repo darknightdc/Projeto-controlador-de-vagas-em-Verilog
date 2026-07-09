@@ -1,0 +1,11 @@
+src/detector.v
+src/codificador.v
+src/vaga.v
+src/topo.v
+src/seletor.v
+src/motorista2.v
+src/bcd_para_7seg.v
+src/mux21a.v
+src/mux22a.v
+src/somador_3b.v
+src/somador_1b.v
